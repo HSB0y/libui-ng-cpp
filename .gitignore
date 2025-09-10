@@ -39,3 +39,21 @@
 
 # debug information files
 *.dwo
+
+# ideas
+.vscode/
+.vs/
+.idea/
+.cache/
+
+# configuration files
+*.ini
+.DS_Store
+
+# build path
+build/
+cmake-build-debug/
+cmake-build-release/
+
+# install path
+install/
